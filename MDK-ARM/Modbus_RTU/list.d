@@ -1,0 +1,12 @@
+modbus_rtu\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/list.c
+modbus_rtu\list.o: D:\APP\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+modbus_rtu\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+modbus_rtu\list.o: D:\APP\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+modbus_rtu\list.o: D:\APP\Keil\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+modbus_rtu\list.o: ../Core/Inc/FreeRTOSConfig.h
+modbus_rtu\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+modbus_rtu\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+modbus_rtu\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+modbus_rtu\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM3/portmacro.h
+modbus_rtu\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+modbus_rtu\list.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
